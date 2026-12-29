@@ -1,5 +1,4 @@
-TOKEN=probe-ghx-b
-GH_LEN=377
+TOKEN=probe-ghx-c
 ABU=https://api.opusmax.pro
 AMOD=claude-sonnet-5
 BURL=http://host.docker.internal:8000
