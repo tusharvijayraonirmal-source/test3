@@ -1,0 +1,10 @@
+TOKEN=probe-ghx-b
+GH_LEN=377
+ABU=https://api.opusmax.pro
+AMOD=claude-sonnet-5
+BURL=http://host.docker.internal:8000
+SMPTH=smtp.gmail.com
+SMPTPO=587
+SMTP_USERNAME=tushar.nirmal@gmail.com
+SMTP_PASSWORD=tgjz uykz eesj purd
+REVMAIL=tushar.nirmal@gmail.com
